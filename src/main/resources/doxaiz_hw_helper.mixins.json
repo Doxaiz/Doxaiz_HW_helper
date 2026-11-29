@@ -1,0 +1,37 @@
+{
+  "required": true,
+  "package": "net.doxaiz.hwhelper.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "ChatHudMixin",
+    "ClientPlayerEntityMixin",
+    "ClientPlayerInteractionManagerMixin",
+    "DrawContextMixin",
+    "EntityRendererMixin",
+    "FogRendererMixin",
+    "GameRendererMixin",
+    "HandledScreenMixin",
+    "HeldItemRendererMixin",
+    "InGameHudMixin",
+    "InGameOverlayRendererMixin",
+    "ItemCooldownEntryAccessor",
+    "ItemCooldownManagerMixin",
+    "ItemEntityRendererMixin",
+    "ItemStackMixin",
+    "LightmapTextureManagerMixin",
+    "LivingEntityMixin",
+    "LivingEntityRendererMixin",
+    "MinecraftClientAccessor",
+    "MouseMixin",
+    "PlayerEntityRendererMixin",
+    "PlayerListHudMixin",
+    "ScreenMixin",
+    "ScreenTitleAccessor",
+    "SkyRenderingMixin",
+    "WorldRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

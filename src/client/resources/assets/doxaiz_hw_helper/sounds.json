@@ -1,0 +1,168 @@
+{
+  "adaptive.clickgui": {
+    "sounds": [{ "name": "doxaiz_hw_helper:adaptive/clickgui", "stream": false }]
+  },
+  "adaptive.module_enable": {
+    "sounds": [{ "name": "doxaiz_hw_helper:adaptive/module_enable", "stream": false }]
+  },
+  "adaptive.module_disable": {
+    "sounds": [{ "name": "doxaiz_hw_helper:adaptive/module_disable", "stream": false }]
+  },
+  "adaptive.music": {
+    "sounds": [{ "name": "doxaiz_hw_helper:adaptive/music", "stream": true }]
+  },
+  "adaptive.typing": {
+    "sounds": [{ "name": "doxaiz_hw_helper:adaptive/typing", "stream": false }]
+  },
+
+  "soup.8bit": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/8bit", "stream": false }]
+  },
+  "soup.aimbooster_hit": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/aimbooster_hit", "stream": false }]
+  },
+  "soup.bell": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/bell", "stream": false }]
+  },
+  "soup.blip": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/blip", "stream": false }]
+  },
+  "soup.bonk": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/bonk", "stream": false }]
+  },
+  "soup.brick": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/brick", "stream": false }]
+  },
+  "soup.bubble": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/bubble", "stream": false }]
+  },
+  "soup.change_category": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/change_category", "stream": false }]
+  },
+  "soup.click": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/click", "stream": false }]
+  },
+  "soup.drum_bass": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/drum_bass", "stream": false }]
+  },
+  "soup.get": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/get", "stream": false }]
+  },
+  "soup.glass": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/glass", "stream": false }]
+  },
+  "soup.gui_close": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/gui_close", "stream": false }]
+  },
+  "soup.gui_open": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/gui_open", "stream": false }]
+  },
+  "soup.magic_pok": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/magic_pok", "stream": false }]
+  },
+  "soup.module_disable": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/module_disable", "stream": false }]
+  },
+  "soup.module_enable": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/module_enable", "stream": false }]
+  },
+  "soup.off": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/off", "stream": false }]
+  },
+  "soup.on": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/on", "stream": false }]
+  },
+  "soup.plastic_ball": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/plastic_ball", "stream": false }]
+  },
+  "soup.pop": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/pop", "stream": false }]
+  },
+  "soup.slider_step": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/slider_step", "stream": false }]
+  },
+  "soup.squish": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/squish", "stream": false }]
+  },
+  "soup.trinket_hit": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/trinket_hit", "stream": false }]
+  },
+  "soup.turn_off_click": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/turn_off_click", "stream": false }]
+  },
+  "soup.turn_on_click": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/turn_on_click", "stream": false }]
+  },
+
+  "soup.abmiss": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/kill_sounds/abmiss", "stream": false }]
+  },
+  "soup.critow": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/kill_sounds/critow", "stream": false }]
+  },
+  "soup.final_blink": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/kill_sounds/final_blink", "stream": false }]
+  },
+  "soup.final_pok": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/kill_sounds/final_pok", "stream": false }]
+  },
+  "soup.neptune": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/kill_sounds/neptune", "stream": false }]
+  },
+  "soup.rust_headshot": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/kill_sounds/rust_headshot", "stream": false }]
+  },
+  "soup.whii": {
+    "sounds": [{ "name": "doxaiz_hw_helper:soup/kill_sounds/whii", "stream": false }]
+  },
+
+  "shape.totem.anime": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/item/totem/anime_use", "stream": false }]
+  },
+  "shape.totem.furry": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/item/totem/furry_use", "stream": false }]
+  },
+  "shape.totem.gryaznaya": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/item/totem/gryaznaya_use", "stream": false }]
+  },
+  "shape.totem.mita": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/item/totem/mita_use", "stream": false }]
+  },
+  "shape.totem.omni": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/item/totem/omni_use", "stream": false }]
+  },
+  "shape.totem.rimuru": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/item/totem/rimuru_use", "stream": false }]
+  },
+  "shape.totem.shape": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/item/totem/shape_use", "stream": false }]
+  },
+  "shape.totem.skull": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/item/totem/skull_use", "stream": false }]
+  },
+  "shape.totem.sweetiefox": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/item/totem/sweetiefox_use", "stream": false }]
+  },
+
+  "shape.hitsound.crime": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/hitsound/crime", "stream": false }]
+  },
+  "shape.hitsound.metallic": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/hitsound/metallic", "stream": false }]
+  },
+  "shape.hitsound.rust": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/hitsound/rust", "stream": false }]
+  },
+  "shape.hitsound.moan1": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/hitsound/moan1", "stream": false }]
+  },
+  "shape.hitsound.moan2": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/hitsound/moan2", "stream": false }]
+  },
+  "shape.hitsound.moan3": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/hitsound/moan3", "stream": false }]
+  },
+  "shape.hitsound.moan4": {
+    "sounds": [{ "name": "doxaiz_hw_helper:shape/hitsound/moan4", "stream": false }]
+  }
+}

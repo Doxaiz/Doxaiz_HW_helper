@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "doxaiz_hw_helper",
+  "version": "${version}",
+  "name": "Doxaiz HW Helper",
+  "description": "Полнофункциональный хелпер для HolyWorld и визуальных улучшений на Minecraft 1.21.11 Fabric.",
+  "authors": [
+    "Doxaiz"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/doxaiz_hw_helper/icons/client.svg",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.doxaiz.hwhelper.HwHelperClient"
+    ]
+  },
+  "mixins": [
+    "doxaiz_hw_helper.mixins.json"
+  ],
+  "accessWidener": "doxaiz_hw_helper.accesswidener",
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

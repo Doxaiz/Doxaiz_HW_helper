@@ -1,0 +1,35 @@
+# Gradle & Build artifacts
+.gradle/
+build/
+out/
+
+# Minecraft client runtime directory
+run/
+
+# IDE & Editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+service_account*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Scratch / Temp
+scratch/
+scratch_audit.py
+*.log
